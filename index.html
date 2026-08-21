@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Living Beyond Maps — short travel films about the places tourists walk past</title>
+<meta name="description" content="Living Beyond Maps publishes short travel videos about neighbourhoods, dishes and customs that rarely make the guidebooks.">
+<style>
+  :root{
+    --ink:#12212B;
+    --ink-soft:#3C525E;
+    --chalk:#F7F8F7;
+    --mist:#DDE3E2;
+    --brass:#B8873A;
+    --deep:#1E4C4F;
+    --display:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --body:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    --mono:ui-monospace,"Cascadia Mono","Consolas","Courier New",monospace;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--chalk);color:var(--ink);
+    font-family:var(--body);font-size:17px;line-height:1.65;
+  }
+  .wrap{max-width:44rem;margin:0 auto;padding:0 1.5rem}
+  a{color:var(--deep)}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+
+  header{border-bottom:1px solid var(--mist);padding:1.25rem 0}
+  .bar{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+  .mark{font-family:var(--display);font-size:1.05rem;letter-spacing:.02em;text-decoration:none;color:var(--ink)}
+  nav a{font-size:.9rem;margin-left:1.1rem;color:var(--ink-soft);text-decoration:none}
+  nav a:hover{color:var(--deep);text-decoration:underline}
+
+  .coord{
+    font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--brass);display:block;margin-bottom:.9rem;
+  }
+  h1{
+    font-family:var(--display);font-weight:400;
+    font-size:clamp(2rem,6vw,3.15rem);line-height:1.12;
+    margin:0 0 1.1rem;letter-spacing:-.01em;
+  }
+  h1 em{font-style:italic;color:var(--deep)}
+  .lede{font-size:1.12rem;color:var(--ink-soft);max-width:34rem;margin:0}
+
+  .hero{padding:4.5rem 0 3.25rem}
+  .rule{height:1px;background:var(--mist);margin:0}
+
+  section{padding:3rem 0}
+  h2{font-family:var(--display);font-weight:400;font-size:1.5rem;margin:0 0 .85rem}
+  p{margin:0 0 1rem;max-width:34rem}
+
+  .places{list-style:none;margin:1.5rem 0 0;padding:0}
+  .places li{
+    display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;
+    padding:.85rem 0;border-top:1px solid var(--mist);align-items:baseline;
+  }
+  .places .where{font-family:var(--mono);font-size:.78rem;color:var(--brass);letter-spacing:.06em}
+  .places .what{margin:0;color:var(--ink-soft)}
+  @media (max-width:32rem){
+    .places li{grid-template-columns:1fr;gap:.15rem}
+  }
+
+  footer{border-top:1px solid var(--mist);padding:2rem 0 3rem;color:var(--ink-soft);font-size:.9rem}
+  footer a{margin-right:1.1rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="mark" href="index.html">Living Beyond Maps</a>
+    <nav>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <span class="coord">Short travel films · published daily</span>
+    <h1>The street two blocks off the one <em>everybody</em> photographs.</h1>
+    <p class="lede">
+      Living Beyond Maps makes short videos about the neighbourhoods, dishes and
+      habits that rarely reach a guidebook — the noodle stall locals queue at,
+      the district that looks like nothing from the main road.
+    </p>
+  </div>
+
+  <hr class="rule">
+
+  <div class="wrap">
+    <section>
+      <span class="coord">What we publish</span>
+      <h2>One minute, one place, one thing worth knowing</h2>
+      <p>
+        Every video takes a single destination and the one detail that changes how
+        you would visit it. No lists, no rankings, no drone montage set to music.
+      </p>
+      <ul class="places">
+        <li>
+          <span class="where">Yanaka, Tokyo</span>
+          <p class="what">The old-town district most visitors never route through.</p>
+        </li>
+        <li>
+          <span class="where">Chinatown, Bangkok</span>
+          <p class="what">Why the boat noodles outrank the pad thai everyone orders.</p>
+        </li>
+        <li>
+          <span class="where">Medina, Marrakech</span>
+          <p class="what">Staying inside a riad instead of booking a hotel.</p>
+        </li>
+      </ul>
+    </section>
+
+    <hr class="rule">
+
+    <section>
+      <span class="coord">Where to watch</span>
+      <h2>YouTube, Facebook and TikTok</h2>
+      <p>
+        The same short films are published to each platform under the handle
+        <strong>@LivingBeyondMaps</strong>. Scheduling and publishing are handled by
+        our own in-house tool, which connects only to accounts we own.
+      </p>
+    </section>
+
+    <hr class="rule">
+
+    <section>
+      <span class="coord">Contact</span>
+      <h2>Get in touch</h2>
+      <p>
+        Questions, corrections or requests to take something down:
+        <a href="mailto:REPLACE_WITH_YOUR_EMAIL">livingbeyondmaps.channel@gmail.com</a>.
+        We answer within a few days.
+      </p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <p>© 2026 Living Beyond Maps</p>
+  </div>
+</footer>
+
+</body>
+</html>
